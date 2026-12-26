@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "POCKET CLICK — ドラム＆ベース練習用メトロノーム",
+  "short_name": "POCKET CLICK",
+  "description": "ドラム・ベース個人練習向けポケットメトロノーム。サブディビジョン、ドロップクリック、ステップアップ、セットリスト保存に対応。オフラインで動作します。",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090A0D",
+  "theme_color": "#090A0D",
+  "categories": ["music", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
