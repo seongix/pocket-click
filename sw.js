@@ -1,6 +1,6 @@
 /* POCKET CLICK service worker: precaches the app shell so the metronome
  * works fully offline (studio basements, rehearsal rooms without signal). */
-const CACHE_VERSION = 'pocket-click-v1';
+const CACHE_VERSION = 'pocket-click-v3';
 const APP_SHELL = [
   './',
   './index.html',
